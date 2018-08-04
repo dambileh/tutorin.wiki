@@ -2,3 +2,5 @@ BraiNet
 BrainNeat
 PlanNet
 PlanNeat
+
+We can also add 'Solutions' terms to above names to make them unique. For example, 'BraiNet Solutions'.
