@@ -61,4 +61,7 @@
 - qualifications [LoQ]
 - experienceInTheField
 
+- occupation
+- qualification
+- occupationGroup
 
