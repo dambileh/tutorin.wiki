@@ -6,28 +6,32 @@
 - title
 - type [conference, workshop]
 - status: [New, Confirmed]
-- description
+- description:
 - instructors: []
-- instructorRequired: boolean
-- instructorRequirement
+- instructorRequirement: multiple
 -- requiredQualifications: [ LoQ ]
 -- optionalQualifications: [ LoQ ]
 -- otherQualifications
 -- experience
+-- quantity
+-- citations
+-- hIndex
+-- i10Index
 
 
 - attendeeRequirement
 -- requiredQualifications: [ LoQ ]
 -- optionalQualifications: [ LoQ ]
 -- otherQualifications
-
+-- experienceLevel [basic, intermediate, advanced]
 
 
 - InstructorRemunerationFromAmount
 - InstructorRemunerationToAmount
-- TransportCostCovered
-- AccomodationCostCovered
-- MealCostCovered
+- RemunerationType [hourly]
+- TransportCostCovered: [No, Full, Partial]
+- AccomodationCostCovered: [No, Full, Partial]
+- MealCostCovered: [No, Full, Partial]
 
 - LateRegistrationFee
 - EarlyRegistrationFee
@@ -38,34 +42,23 @@
 - ApplicationDeadLine
 - RegistrationFeeAward
 
-- InfoLink
+- Information Link
 
 
-## Conference
+### Instructor
 
+- title
+- name
+- jobDetail
+-- position
+-- company/instition
+-- department
 
+- education
+- email
+- address
+- dob
+- qualifications [LoQ]
+- experienceInTheField
 
-## Workshop
-
-
-
-
--- 
-
-
-
-List of fields:
-
-
-
-List of qualifications:
-
-
-- Principle-investigator
-- Professor
-- Assistant professor
-- University graduate
-- PHD
-- Post Doctorate Fellow
-- 
 
