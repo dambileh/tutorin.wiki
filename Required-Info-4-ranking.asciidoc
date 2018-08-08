@@ -44,8 +44,8 @@ b.	Related Experience
 i.	Less than 1 year
 ii.	1-2 years
 iii.	3-5 years
-iv.	More than 5 years
-C.	Education 3
+i.	More than 5 years
+B.	Education 3
 a.	Field of Study
 b.	Related Experience
 i.	Less than 1 year
