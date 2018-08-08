@@ -1,0 +1,55 @@
+•	Education 1 (Highest)
+o	Field of Study
+o	Related Experience 
+•	Less than 1 year
+•	Affiliation
+o	Academia
+•	Position
+•	Director/Head
+•	Principal investigator (PI)
+•	Lecturer
+•	Researcher
+•	Fellow
+•	Other Staff???
+•	Institute Name
+•	Department
+•	City
+•	Country
+o	Organisation
+•	Position
+•	Director/Head
+•	Fellow
+•	Other Staff???
+•	Organization Name
+•	Department
+•	City
+•	Country
+o	Industry
+•	Position
+•	Director/Head
+•	Research & Development
+•	Fellow
+•	Other Staff???
+•	Company Name
+•	Department
+•	City
+•	Country
+o	Freelance
+•	1-2 years
+•	3-5 years
+•	More than 5 years
+•	Education 2 
+o	Field of Study
+o	Related Experience
+•	Less than 1 year
+•	1-2 years
+•	3-5 years
+•	More than 5 years
+•	Education 3
+o	Field of Study
+o	Related Experience
+•	Less than 1 year
+•	1-2 years
+•	3-5 years
+•	More than 5 years
+
