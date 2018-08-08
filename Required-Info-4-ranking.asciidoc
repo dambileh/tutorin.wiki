@@ -1,55 +1,55 @@
-•	Education 1 (Highest)
-o	Field of Study
-o	Related Experience 
-•	Less than 1 year
-•	Affiliation
-o	Academia
-•	Position
-•	Director/Head
-•	Principal investigator (PI)
-•	Lecturer
-•	Researcher
-•	Fellow
-•	Other Staff???
-•	Institute Name
-•	Department
-•	City
-•	Country
-o	Organisation
-•	Position
-•	Director/Head
-•	Fellow
-•	Other Staff???
-•	Organization Name
-•	Department
-•	City
-•	Country
-o	Industry
-•	Position
-•	Director/Head
-•	Research & Development
-•	Fellow
-•	Other Staff???
-•	Company Name
-•	Department
-•	City
-•	Country
-o	Freelance
-•	1-2 years
-•	3-5 years
-•	More than 5 years
-•	Education 2 
-o	Field of Study
-o	Related Experience
-•	Less than 1 year
-•	1-2 years
-•	3-5 years
-•	More than 5 years
-•	Education 3
-o	Field of Study
-o	Related Experience
-•	Less than 1 year
-•	1-2 years
-•	3-5 years
-•	More than 5 years
+A.	Education 1 (Highest)
+a.	Field of Study
+b.	Related Experience 
+i.	Less than 1 year
+1.	Affiliation
+a.	Academia
+i.	Position
+1.	Director/Head
+2.	Principal investigator (PI)
+3.	Lecturer
+4.	Researcher
+5.	Fellow
+6.	Other Staff???
+ii.	Institute Name
+iii.	Department
+iv.	City
+v.	Country
+b.	Organisation
+i.	Position
+1.	Director/Head
+2.	Fellow
+3.	Other Staff???
+ii.	Organization Name
+iii.	Department
+iv.	City
+v.	Country
+c.	Industry
+i.	Position
+1.	Director/Head
+2.	Research & Development
+3.	Fellow
+4.	Other Staff???
+ii.	Company Name
+iii.	Department
+iv.	City
+v.	Country
+d.	Freelance
+ii.	1-2 years
+iii.	3-5 years
+iv.	More than 5 years
+B.	Education 2 
+a.	Field of Study
+b.	Related Experience
+i.	Less than 1 year
+ii.	1-2 years
+iii.	3-5 years
+iv.	More than 5 years
+C.	Education 3
+a.	Field of Study
+b.	Related Experience
+i.	Less than 1 year
+ii.	1-2 years
+iii.	3-5 years
+iv.	More than 5 years
 
